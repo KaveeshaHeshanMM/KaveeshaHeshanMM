@@ -4,7 +4,7 @@
 
 I'm a third-year BEng (Hons) Software Engineering student at the **Informatics Institute of Technology (IIT)**, affiliated with the **University of Westminster**, currently on a six-month industrial placement in the IT Department of the **National Savings Bank (NSB)**, Sri Lanka.
 
-I enjoy building software that solves real-world problems, and I'm especially interested in **IoT**, **machine learning** and **cloud computing**.
+I enjoy building software that solves real-world problems, and I'm especially interested in **IoT** and **cloud computing**.
 
 ---
 
