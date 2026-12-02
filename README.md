@@ -73,6 +73,8 @@ Supporting the team building an in-house web application that reconciles card se
 
 <img width="2000" height="1414" alt="Kaveesha" src="https://github.com/user-attachments/assets/aeec8b5e-05df-4fbd-97fa-3d2bb02629db" />
 
+**Diploma in Spoken English – Merit Pass** · British Way English Academy · Aug 2023.
+
 
 ---
 
