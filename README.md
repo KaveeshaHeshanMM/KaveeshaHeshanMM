@@ -75,7 +75,7 @@ Supporting the team building an in-house web application that reconciles card se
 
 **Diploma in Spoken English – Merit Pass** · British Way English Academy · Aug 2023.
 
-<img width="559" height="800" alt="1796192320444_image" src="https://github.com/user-attachments/assets/475fee17-55fd-4238-b294-91cbfc093919" />
+<img width="400" alt="1796192320444_image" src="https://github.com/user-attachments/assets/475fee17-55fd-4238-b294-91cbfc093919" />
 
 
 
