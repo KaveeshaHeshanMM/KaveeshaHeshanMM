@@ -67,6 +67,15 @@ Supporting the team building an in-house web application that reconciles card se
 
 ---
 
+## Certifications
+
+**Hult Prize Qualifiers Round – Attendee** · EF Hult Prize Foundation · Feb 2026. Attended the Hult Prize Qualifiers Round organized at the Informatics Institute of Technology (IIT) Sri Lanka on 21 February 2026 with my AquaTick team.
+
+<img width="2000" height="1414" alt="Kaveesha" src="https://github.com/user-attachments/assets/aeec8b5e-05df-4fbd-97fa-3d2bb02629db" />
+
+
+---
+
 ## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaveesha-marasinghe-827356358/)
