@@ -71,11 +71,11 @@ Supporting the team building an in-house web application that reconciles card se
 
 **Hult Prize Qualifiers Round – Attendee** · EF Hult Prize Foundation · Feb 2026. Attended the Hult Prize Qualifiers Round organized at the Informatics Institute of Technology (IIT) Sri Lanka on 21 February 2026 with my AquaTick team.
 
-<img width="2000" height="1414" alt="Kaveesha" src="https://github.com/user-attachments/assets/aeec8b5e-05df-4fbd-97fa-3d2bb02629db" />
+<img width="2000" height="1414" alt="Hult Prize Qualifiers Round certificate" src="https://github.com/user-attachments/assets/aeec8b5e-05df-4fbd-97fa-3d2bb02629db" />
 
 **Diploma in Spoken English – Merit Pass** · British Way English Academy · Aug 2023.
 
-<img width="400" alt="1796192320444_image" src="https://github.com/user-attachments/assets/475fee17-55fd-4238-b294-91cbfc093919" />
+<img width="400" alt="Diploma in Spoken English certificate" src="https://github.com/user-attachments/assets/475fee17-55fd-4238-b294-91cbfc093919" />
 
 
 
