@@ -25,7 +25,7 @@ My part: Co-Founder and Lead Developer. I built the Flutter mobile app screens f
 ### NSB Reconciliation Workbench – NSB internship
 *Internal bank system – code is not public*
 
-Built parts of an in-house web application for the Finance Division that reconciles General Ledger records against Mastercard, Visa, LankaPay (ATM Issuing and ATM Acquiring) and E-Banking settlement files using a multi-stage matching engine. I built backend features (Python, FastAPI, SQL Server), supported UAT and bug tracking in ClickUp, and wrote system documentation and user guides, including a user manual for the LankaPay streams, working with my supervisor Mr. Chamika Thennakoon and under his guidance.
+I built an in-house web application for the Finance Division that reconciles General Ledger records against Mastercard, Visa, LankaPay (ATM Issuing and ATM Acquiring) and E-Banking settlement files using a multi-stage matching engine, under the guidance of my supervisor Mr. Chamika Thennakoon. I built backend features (Python, FastAPI, SQL Server), supported UAT and bug tracking in ClickUp, and wrote system documentation and user guides, including a user manual for the LankaPay streams.
 
 ### Confirmation for COB – NSB internship
 *Internal bank system – code is not public*
