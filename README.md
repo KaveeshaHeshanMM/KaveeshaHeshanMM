@@ -22,10 +22,10 @@ A smart fish-farming management system built by a team of six as our Software De
 
 My part: Co-Founder and Lead Developer. I built the Flutter mobile app screens for the pond dashboard and the live water quality charts (Firebase Realtime Database).
 
-### Card Settlement Reconciliation App – NSB internship
+### NSB Reconciliation Workbench – NSB internship
 *Internal bank system – code is not public*
 
-Supporting the team building an in-house web application that reconciles card settlement files against the bank's general ledger. I help with testing during UAT, bug tracking in ClickUp and preparing user guides for the Finance Department.
+Supporting the team building an in-house web application for the Finance Division that reconciles General Ledger records against Mastercard, Visa, LankaPay (ATM Issuing and ATM Acquiring) and E-Banking settlement files using a multi-stage matching engine. I add backend features (Python, FastAPI, SQL Server), help with UAT and bug tracking in ClickUp, and prepare system documentation and user guides, including a user manual for the LankaPay streams, under the guidance of Mr. Chamika Thennakoon.
 
 ### Confirmation for COB – NSB internship
 *Internal bank system – code is not public*
