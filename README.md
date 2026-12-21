@@ -27,6 +27,18 @@ My part: Co-Founder and Lead Developer. I built the Flutter mobile app screens f
 
 Supporting the team building an in-house web application that reconciles card settlement files against the bank's general ledger. I help with testing during UAT, bug tracking in ClickUp and preparing user guides for the Finance Department.
 
+### Confirmation for COB – NSB internship
+*Internal bank system – code is not public*
+
+A web application I built and deployed for the Finance Division, under the guidance of my supervisor Mr. Chamika Thennakoon, replacing a manual Excel-based daily checking process.
+
+- Automates the bank's 14 daily T24 file-reconciliation checks (LINE.BAL & CRC)
+- Gives an instant Confirmation for COB result for end-of-day closing
+- Role-based sign-in and access control
+- Full per-check audit history and admin tools
+
+Built with React, FastAPI and SQL Server, deployed on a production Linux server.
+
 ### Other projects
 - **[UN SDG 3 Website](https://github.com/KaveeshaHeshanMM/UN-SDG3-Good-Health-Website)** – multi-page website promoting good health and well-being (HTML, CSS, JavaScript) · [Live demo](https://kaveeshaheshanmm.github.io/UN-SDG3-Good-Health-Website/)
 - **[User Management CRUD](https://github.com/KaveeshaHeshanMM/React-Flask-CRUD)** – full-stack CRUD app with a React frontend, Flask REST API and MySQL database
